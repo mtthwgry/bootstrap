@@ -34,3 +34,4 @@ export VISUAL="code"
 # zsh-syntax-highlighting — must be sourced last.
 _zsh_syntax="$(brew --prefix 2>/dev/null)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
 [[ -f "$_zsh_syntax" ]] && source "$_zsh_syntax"
+export PATH="$HOME/.local/bin:$PATH"
