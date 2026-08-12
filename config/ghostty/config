@@ -1,6 +1,7 @@
 theme = Catppuccin Mocha
 
 font-feature = -dlig
+font-size = 16
 
 window-save-state = always
 
