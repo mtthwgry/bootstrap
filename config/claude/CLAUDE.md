@@ -30,6 +30,21 @@ Follow the repo's PR template when it has one. Keep the headings, keep the conte
 - **Manufactured concerns.** If nothing is worth flagging, say so in one line. Never pad the hotspots section.
 - **Self-praise.** No "comprehensive", no "robust". Say what it does.
 
+### Slop is structural, not only lexical
+
+Short sentences and active voice do not make text good. Rhythm and shape give away generated prose faster than vocabulary does. Delete these on sight:
+
+- **Preamble that restates the project.** "Forge's thesis is that the harness verifies rather than trusting the agent." The reviewer works here. Start at the change.
+- **Signposting.** "It has two halves." "There are three parts." Give the content. Do not announce its shape first.
+- **Aphorisms.** "A citation to a missing file is a fact." A line that sounds insightful and cannot be acted on is filler wearing a suit.
+- **Antithesis for rhythm.** "a comparison rather than a hunt", "X, not Y" when Y was never on the table.
+- **Short declaratives used for cadence.** "The executor has that." "They never block." Three-word sentences in a row are a drumbeat, not information.
+- **Abstract nouns where a name exists.** Write `inspectCitations` in `groom/verify.ts`, not "the mechanical half". Write `FORGE_VERIFY_SPEC=off`, not "a flag disables it".
+
+Name the function, the file, the flag, the command. A description full of real identifiers cannot drift into essay, because identifiers are checkable and rhetoric is not.
+
+**Aim for boring.** A good PR description reads like a colleague telling you what they changed, not like an argument for it.
+
 ### Rules
 
 - Never claim a check passed unless you ran it. Say plainly what you could not verify and why.
